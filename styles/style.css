@@ -278,6 +278,10 @@
 }
 
 @media (width <= 375px) {
+  .header__logo {
+    font-size: clamp(42px, 13.07vw, 49px);
+  }
+
   .card__label {
     inset-inline-end: 11px;
   }
